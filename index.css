@@ -1,5 +1,6 @@
-body {background-color: #000}
-#console {font-family: courier, monospace;color: #fff;width:750px;margin-left:auto;margin-right:auto;margin-top:100px;font-size:14px;}
+body {background-color: #000;margin:0}
+#console {font-family: courier, monospace;color: #fff;width:100%;max-width:750px;box-sizing:border-box;padding:0 16px;overflow-wrap:break-word;word-wrap:break-word;margin-left:auto;margin-right:auto;margin-top:100px;font-size:14px;}
+@media (max-width: 600px) {#console {margin-top:24px;padding:0 12px;font-size:13px;}}
 a {color: #0bc;text-decoration: none;}
 #a {color: #0f0;}
 #c {color: #0bc;}

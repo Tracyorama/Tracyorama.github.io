@@ -27,7 +27,7 @@ addText:function(key){
 	}  
 	  
 		else if(key.keyCode==27){   
-		Typer.hidepop();   
+		Typer.hidepop();  
 	}  
 	  
 		else if(Typer.text){   
@@ -72,7 +72,7 @@ updLstChr:function(){
 function replaceUrls(text) {var http = text.indexOf("http://");var space = text.indexOf(".me ", http);
 if (space != -1) {   
 	var url = text.slice(http, space-1);  
-	return text.replace(url, "<a href=\\""  + url + "\\">" + url + "</a>");  
+	return text.replace(url, "<a href=\""  + url + "\">" + url + "</a>");  
 }   
   
 else {  
@@ -82,9 +82,10 @@ else {
 }
 
 
-Typer.speed=3;Typer.file="[Tracyorama].txt"; // TracyoramaTyper.init();
+Typer.speed=3;Typer.file="Tracyorama.txt";
+Typer.init();
 var timer = setInterval("t();", 30);function t() {Typer.addText({"keyCode": 123748});
-if (Typer.index > Typer.text.length) {  
+if (Typer.text && Typer.index > Typer.text.length) {  
 	clearInterval(timer);  
 } 
 
