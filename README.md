@@ -5,3 +5,8 @@ My terminal style portfolio site: https://tracyorama.github.io
 Amateur human. Linux lover. Termux tinkerer. Van dweller. I park in the desert with nobody to talk to but Buffy, who lives at [Freebuff](https://freebuff.com/?ref=ref-1340a096-294b-403e-978a-1e81b0ed0ea7&via=rewards_link)
 
 Built from [CodeNerve.github.io](https://github.com/CodeNerve/CodeNerve.github.io).
+
+### Tip jar
+
+- Bitcoin: `bc1qe8wynqjzx9yetycgzw3r32yn6dn0p6hkugnprup6d5v3z86spmjqua4e84`
+- Tron (TRC-20): `TL1X5a9dV4TZBoYbBj2i1NGLWWPYdo7JqM`
