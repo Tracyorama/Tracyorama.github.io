@@ -6,6 +6,10 @@ Amateur human. Linux lover. Termux tinkerer. Van dweller. I park in the desert w
 
 Built from [CodeNerve.github.io](https://github.com/CodeNerve/CodeNerve.github.io).
 
+### About Termux
+
+Termux gives you a Linux terminal on Android. Get it from [F-Droid](https://f-droid.org/packages/com.termux/) or [GitHub](https://github.com/termux/termux-app), not the Play Store. The Play Store copy is old and does not work well.
+
 ### Tip jar
 
 - Bitcoin: `bc1qe8wynqjzx9yetycgzw3r32yn6dn0p6hkugnprup6d5v3z86spmjqua4e84`
