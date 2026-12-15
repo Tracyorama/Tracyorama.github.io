@@ -1,6 +1,6 @@
 ### **Hello World** 🌎 ⚧️ 🏳️‍⚧️  •⍼
 
-Trying to fork this repo from CodeNerve.github.io
+Copied this from CodeNerve.github.io
 <!--
 **Tracyorama/Tracyorama** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile
 
