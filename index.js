@@ -100,3 +100,29 @@ function renderThelemicDate(){
 }
 renderThelemicDate();
 setInterval(renderThelemicDate,60000);
+
+function isLeapYear(year){
+	return (year%4===0&&year%100!==0)||year%400===0;
+}
+
+function renderDiscordianDate(){
+	var el=document.getElementById("discordian");
+	if(!el)return;
+	var now=new Date();
+	var year=now.getFullYear();
+	var matrix=now.getMonth();
+	var day=now.getDate();
+	var yold=year+1166;
+	if(isLeapYear(year)&&matrix===1&&day===29){
+		el.textContent="St. Tib's Day, "+yold+" YOLD";
+		return;
+	}
+	var seasons=["Chaos","Discord","Confusion","Bureaucracy","Aftermath"];
+	var weekdays=["Sweetmorn","Boomtime","Pungenday","Prickle-Prickle","Setting Orange"];
+	var d=Math.floor((Date.UTC(year,matrix,day)-Date.UTC(year,0,1))/86400000)+1;
+	if(isLeapYear(year)&&matrix>=2)d-=1;
+	var idx=d-1;
+	el.textContent=weekdays[idx%5]+", "+seasons[Math.floor(idx/73)]+" "+(idx%73+1)+" \u00b7 "+yold+" YOLD";
+}
+renderDiscordianDate();
+setInterval(renderDiscordianDate,60000);
