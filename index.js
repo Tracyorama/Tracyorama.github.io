@@ -27,7 +27,7 @@ addText:function(key){
 	}  
 	  
 		else if(key.keyCode==27){   
-		Typer.hidepop();  
+		Typer.hidepop();   
 	}  
 	  
 		else if(Typer.text){   
@@ -90,3 +90,13 @@ if (Typer.text && Typer.index > Typer.text.length) {
 } 
 
 }
+
+function renderThelemicDate(){
+	var el=document.getElementById("thelemic");
+	if(!el||!window.ThelemaTime)return;
+	var td=ThelemaTime.compute(new Date());
+	var short=function(pos){return pos.sign.english.slice(0,3);};
+	el.textContent="Sun "+td.sun.degree+" "+short(td.sun)+" : Moon "+td.moon.degree+" "+short(td.moon)+" \u00b7 "+ThelemaTime.formatYear(td.year.docosade,td.year.yearInDocosade)+" A.L.";
+}
+renderThelemicDate();
+setInterval(renderThelemicDate,60000);
