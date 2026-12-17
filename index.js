@@ -27,7 +27,7 @@ addText:function(key){
 	}  
 	  
 		else if(key.keyCode==27){   
-		Typer.hidepop();   
+		Typer.hidepop();  
 	}  
 	  
 		else if(Typer.text){   
