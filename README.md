@@ -14,3 +14,4 @@ Termux gives you a Linux terminal on Android. Get it from [F-Droid](https://f-dr
 
 - Bitcoin: `bc1qe8wynqjzx9yetycgzw3r32yn6dn0p6hkugnprup6d5v3z86spmjqua4e84`
 - Tron (TRC-20): `TL1X5a9dV4TZBoYbBj2i1NGLWWPYdo7JqM`
+- [<img src="assets/icepick.png" height="20" alt="ice pick" align="absmiddle"> Buy me a lobotomy](https://buymeacoffee.com/tracyorama)
