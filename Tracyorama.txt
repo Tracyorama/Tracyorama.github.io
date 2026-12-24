@@ -9,3 +9,4 @@ This is the portflio website in the skin of a terminal.<!-- laglaglaglaglaglagla
 <!-- slightdelayhere-->, Feel free to send me an <a href="mailto:Tracyorama@gmail.com">Email</a>.
 <p>93, 93/93! ⚧️ 🏳️‍⚧️  •⍼</p>
 <p>Buffy fixed this <a href="https://github.com/Tracyorama/Tracyorama.github.io">GitHub Pages repo</a> for me. My terminal portfolio types again, and the links work now.</p><p>Buffy is free and unlimited. You can ask it questions, build a small web page, or get a job done for you. It works on your phone too.</p><p>Want to give it a try? Start here: <a href="https://freebuff.com/?ref=ref-1340a096-294b-403e-978a-1e81b0ed0ea7&via=rewards_link">FreeBuff</a></p>
+<p>If you'd like to make your own terminal site, <a href="https://github.com/Tracyorama/Tracyorama.github.io">click here</a>.</p>
